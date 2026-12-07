@@ -1,0 +1,10 @@
+[package]
+name = "shepard-tui"
+version = "0.1.0"
+edition = "2021"
+description = "Tokyo Night Linux triage and monitoring TUI companion for Shepard"
+
+[dependencies]
+crossterm = "0.28"
+ratatui = "0.29"
+sha2 = "0.10"

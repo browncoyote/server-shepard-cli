@@ -1,0 +1,6 @@
+# Host Baseline Notes (Template)
+
+- **Role:** Linux workstation or lab host
+- **Expected listening services:** sshd, local development or service listeners only
+- **Load expectations:** Low idle load; investigate sustained spikes above baseline
+- **Inspection scope:** Read-only triage first; verify file hashes and paths before taking action
